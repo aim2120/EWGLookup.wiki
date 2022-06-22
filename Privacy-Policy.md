@@ -1,0 +1,1 @@
+This extension syncs products the user saves on their Google Chrome account for extension use only. The extension does not share this information with any outside sources. No information is collected about the user.
